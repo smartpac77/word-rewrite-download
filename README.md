@@ -11,6 +11,8 @@ If your account supports "Add from URL" in Word's add-in dialog, use this URL di
 
 Otherwise, use "Add from File" (or "Upload My Add-in") with [`word-rewrite-manifest.xml`](word-rewrite-manifest.xml) from this repo — same file, just downloadable on its own.
 
+A step-by-step install guide (PDF) is on the [Releases](../../releases) page — currently English only, more languages to follow.
+
 ## How to install (sideload)
 
 - **Word on the web**: Home ribbon → **Add-ins** → **More Add-ins** → **My Add-ins** → **Upload My Add-in** → select the manifest file.
