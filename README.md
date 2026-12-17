@@ -29,6 +29,8 @@ First time, open Settings to choose an AI provider, paste your own API key, and 
 
 Try it free for 30 days. After that, a lifetime license is just **$1** — one-time payment, no subscription. 30-day money-back guarantee.
 
+[Buy the license on Payhip](https://payhip.com/b/tbB5Q).
+
 All proceeds are donated to charities supporting orphans and underprivileged students in Ethiopia and Tanzania.
 
 ## Requirements
